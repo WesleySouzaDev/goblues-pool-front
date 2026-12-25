@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* Semantic tokens: components use bg-surface, text-muted, border-border...
+   so dark mode is a single variable swap instead of dark: on every class. */
+:root {
+  --bg: #f5f9fc;
+  --surface: #ffffff;
+  --surface-muted: #eef4f9;
+  --fg: #0b1b2b;
+  --muted: #5b6b7c;
+  --border: #dbe5ee;
+  --primary: #0369a1;
+  --primary-hover: #075985;
+  --primary-fg: #ffffff;
+  --primary-soft: #e0f2fe;
+  --accent: #06b6d4;
+  --danger: #dc2626;
+  --danger-soft: #fef2f2;
+  --success: #059669;
+  --success-soft: #ecfdf5;
+  --ring: #0ea5e9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #06111c;
+    --surface: #0b1a2a;
+    --surface-muted: #102236;
+    --fg: #e6eef6;
+    --muted: #93a4b5;
+    --border: #1c3248;
+    --primary: #38bdf8;
+    --primary-hover: #7dd3fc;
+    --primary-fg: #04121f;
+    --primary-soft: #0c2a40;
+    --accent: #22d3ee;
+    --danger: #f87171;
+    --danger-soft: #2a1215;
+    --success: #34d399;
+    --success-soft: #0b2a20;
+    --ring: #38bdf8;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-fg: var(--primary-fg);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
